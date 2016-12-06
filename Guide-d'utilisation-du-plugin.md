@@ -1,3 +1,8 @@
+> -----
+> _**Page en cours de rédaction**_
+> -----
+> -----
+
 ![Aperçu du menu](http://i.imgur.com/ihY93zB.png?1)
 
 ![Message du jour](http://i.imgur.com/opuQNZk.png?1)
